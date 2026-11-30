@@ -34,10 +34,10 @@ export function createId(prefix = 'id'): string {
 
 export function createSampleOsakaTrip(): Trip {
   const now = new Date().toISOString();
-  const m1: Member = { id: 'm_minsu', name: '민수', color: PASTEL_COLORS[0], emoji: '🦊', active: true };
-  const m2: Member = { id: 'm_jieun', name: '지은', color: PASTEL_COLORS[1], emoji: '🐰', active: true };
-  const m3: Member = { id: 'm_hyunwoo', name: '현우', color: PASTEL_COLORS[2], emoji: '🐻', active: true };
-  const m4: Member = { id: 'm_seoyeon', name: '서연', color: PASTEL_COLORS[3], emoji: '🐥', active: true };
+  const m1: Member = { id: 'm_minsu', name: '샌디', color: PASTEL_COLORS[0], emoji: '🦊', active: true };
+  const m2: Member = { id: 'm_jieun', name: '에밀리', color: PASTEL_COLORS[1], emoji: '🐰', active: true };
+  const m3: Member = { id: 'm_hyunwoo', name: '앨리스', color: PASTEL_COLORS[2], emoji: '🐻', active: true };
+  const m4: Member = { id: 'm_seoyeon', name: '라헬', color: PASTEL_COLORS[3], emoji: '🐥', active: true };
   const allIds = [m1.id, m2.id, m3.id, m4.id];
 
   const jpyRate = { baseUnit: 100 as const, rateInSettlement: 950, isManualSettlementAmount: false };
@@ -69,7 +69,7 @@ export function createSampleOsakaTrip(): Trip {
     sharedItems: [
       {
         id: 'si_1',
-        name: '사케 1병 (민수·현우)',
+        name: '사케 1병 (샌디·앨리스)',
         amountMinor: 3000,
         beneficiaryIds: [m1.id, m3.id],
       },
@@ -204,7 +204,7 @@ export function createSampleOsakaTrip(): Trip {
       sharedItems: [
         {
           id: 'si_1',
-          name: '사케 1병 (민수·현우)',
+          name: '사케 1병 (샌디·앨리스)',
           amountMinor: 3000,
           beneficiaryIds: [m1.id, m3.id],
         },
